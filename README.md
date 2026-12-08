@@ -1,17 +1,43 @@
-# first
 
-A new Flutter project.
+MOVIESAPP – Catalogue mobile de films
 
-## Getting Started
+Réalisé par : Akram Chegue
 
-This project is a starting point for a Flutter application.
+Description du projet
 
-A few resources to get you started if this is your first Flutter project:
+MOVIESAPP est une application mobile conçue avec Flutter et Dart, permettant de découvrir différents films grâce aux données fournies par l'API TMDB.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Le projet regroupe les fonctionnalités des deux travaux pratiques dans une seule application, en associant une interface d'authentification à un catalogue dynamique de films.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+L'identité visuelle repose sur une combinaison de noir et de rouge, inspirée de l'univers cinématographique.
+
+Fonctionnalités principales
+
+- Écran d'accueil avec logo personnalisé.
+- Page de connexion avec authentification de démonstration.
+- Affichage et masquage du mot de passe.
+- Navigation vers le catalogue après la connexion.
+- Récupération des données depuis l'API TMDB.
+- Affichage des films populaires.
+- Consultation des films les mieux notés.
+- Classement des films par genre.
+- Recherche de films.
+- Présentation des affiches et des évaluations.
+- Interface graphique moderne et interactive.
+
+Technologies utilisées
+
+- Flutter
+- Dart
+- Android Studio
+- API TMDB
+- Requêtes HTTP
+- Format JSON
+- Widgets Flutter
+- Git et GitHub
+
+Objectif pédagogique
+
+L'objectif de ce travail est de maîtriser les bases du développement d'applications mobiles, la navigation entre les interfaces, la récupération de données externes et leur présentation dynamique.
+
+MOVIESAPP constitue une application pédagogique de découverte de films et non une plateforme de diffusion de contenus vidéo.
